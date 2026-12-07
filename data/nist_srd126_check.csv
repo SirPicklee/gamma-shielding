@@ -1,0 +1,74 @@
+# NIST Standard Reference Database 126 (Hubbell & Seltzer, NISTIR 5632, doi:10.18434/T4D01F)
+# mu/rho and mu_en/rho in cm2/g, read from the NIST web tables on 2026-12-07:
+#   https://pml.nist.gov/PhysRefData/XrayMassCoef/ElemTab/z26.html  (iron)
+#   https://pml.nist.gov/PhysRefData/XrayMassCoef/ElemTab/z82.html  (lead)
+#   https://pml.nist.gov/PhysRefData/XrayMassCoef/ComTab/water.html
+#   https://pml.nist.gov/PhysRefData/XrayMassCoef/ComTab/concrete.html  (ordinary concrete, rho = 2.3)
+#   https://pml.nist.gov/PhysRefData/XrayMassCoef/ComTab/air.html  (dry air, near sea level)
+# Used only as an independent check of the EPRDATA14 cross sections and of the ICRP 74 air-kerma coefficients.
+material,energy_MeV,mu_rho,mu_en_rho
+lead,0.03,3.032E+01,2.536E+01
+lead,0.1,5.549E+00,1.976E+00
+lead,0.2,9.985E-01,5.870E-01
+lead,0.5,1.614E-01,9.128E-02
+lead,0.6,1.248E-01,6.819E-02
+lead,0.8,8.870E-02,4.644E-02
+lead,1.0,7.102E-02,3.654E-02
+lead,1.25,5.876E-02,2.988E-02
+lead,1.5,5.222E-02,2.640E-02
+lead,2.0,4.606E-02,2.360E-02
+lead,3.0,4.234E-02,2.322E-02
+lead,5.0,4.272E-02,2.600E-02
+lead,10.0,4.972E-02,3.181E-02
+iron,0.03,8.176E+00,7.251E+00
+iron,0.1,3.717E-01,2.177E-01
+iron,0.2,1.460E-01,4.825E-02
+iron,0.5,8.414E-02,2.914E-02
+iron,0.6,7.704E-02,2.836E-02
+iron,0.8,6.699E-02,2.714E-02
+iron,1.0,5.995E-02,2.603E-02
+iron,1.25,5.350E-02,2.472E-02
+iron,1.5,4.883E-02,2.360E-02
+iron,2.0,4.265E-02,2.199E-02
+iron,3.0,3.621E-02,2.042E-02
+iron,5.0,3.146E-02,1.983E-02
+iron,10.0,2.994E-02,2.108E-02
+water,0.03,3.756E-01,1.557E-01
+water,0.1,1.707E-01,2.546E-02
+water,0.2,1.370E-01,2.967E-02
+water,0.5,9.687E-02,3.299E-02
+water,0.6,8.956E-02,3.284E-02
+water,0.8,7.865E-02,3.206E-02
+water,1.0,7.072E-02,3.103E-02
+water,1.25,6.323E-02,2.965E-02
+water,1.5,5.754E-02,2.833E-02
+water,2.0,4.942E-02,2.608E-02
+water,3.0,3.969E-02,2.281E-02
+water,5.0,3.031E-02,1.915E-02
+water,10.0,2.219E-02,1.566E-02
+concrete,0.03,9.601E-01,7.157E-01
+concrete,0.1,1.738E-01,3.649E-02
+concrete,0.2,1.282E-01,2.868E-02
+concrete,0.5,8.915E-02,3.033E-02
+concrete,0.6,8.236E-02,3.015E-02
+concrete,0.8,7.227E-02,2.940E-02
+concrete,1.0,6.495E-02,2.843E-02
+concrete,1.25,5.807E-02,2.716E-02
+concrete,1.5,5.288E-02,2.595E-02
+concrete,2.0,4.557E-02,2.395E-02
+concrete,3.0,3.701E-02,2.120E-02
+concrete,5.0,2.908E-02,1.840E-02
+concrete,10.0,2.278E-02,1.617E-02
+air,0.03,3.538E-01,1.537E-01
+air,0.1,1.541E-01,2.325E-02
+air,0.2,1.233E-01,2.672E-02
+air,0.5,8.712E-02,2.966E-02
+air,0.6,8.055E-02,2.953E-02
+air,0.8,7.074E-02,2.882E-02
+air,1.0,6.358E-02,2.789E-02
+air,1.25,5.687E-02,2.666E-02
+air,1.5,5.175E-02,2.547E-02
+air,2.0,4.447E-02,2.345E-02
+air,3.0,3.581E-02,2.057E-02
+air,5.0,2.751E-02,1.740E-02
+air,10.0,2.045E-02,1.450E-02

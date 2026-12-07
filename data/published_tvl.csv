@@ -1,0 +1,23 @@
+# Published shielding values used as checks (thicknesses in cm).
+# CNSC = Canadian Nuclear Safety Commission, Radionuclide Information Booklet, v4.0 (Feb 2017),
+#   https://www.queensu.ca/risk/sites/rsswww/files/uploaded_files/EHS/Radiation%20Safety/Radionuclide-Information-Booklet-2016-eng.pdf
+#   Point source; computed with Nucleonica Dosimetry & Shielding++ (NIST mu/rho + ANSI/ANS-6.4.3-1991 buildup),
+#   ordinary concrete 2.3 g/cm3; dose quantity not stated. Values printed in mm, converted here to cm.
+# NCRP49 = broad-beam equilibrium TVLs of NCRP Report 49 (1976), as quoted by a secondary web source
+#   (https://www.calculatorcollection.org/en/calculators/nuclear/nuclear-shielding-thickness/); not checked
+#   against the report itself -> treated as indicative only.
+source,nuclide,material,HVL1,HVL2,TVL1,TVL2
+CNSC,Cs-137,lead,0.94,0.67,2.4,2.0
+CNSC,Cs-137,iron,3.8,1.9,7.9,5.1
+CNSC,Cs-137,concrete,12.1,6.2,25.5,16.0
+CNSC,Co-60,lead,2.0,1.4,5.0,4.0
+CNSC,Co-60,iron,4.3,2.6,9.9,6.9
+CNSC,Co-60,concrete,13.1,8.1,30.5,21.1
+NCRP49,Cs-137,lead,,,,2.1
+NCRP49,Cs-137,iron,,,,5.3
+NCRP49,Cs-137,concrete,,,,15.7
+NCRP49,Co-60,lead,,,,4.0
+NCRP49,Co-60,iron,,,,6.9
+NCRP49,Co-60,concrete,,,,20.6
+# CNSC gamma dose-rate constants (effective dose, ICRP 116 AP, point source, 1 m), uSv/h per GBq:
+# Cs-137 77.89, Co-60 304.5
